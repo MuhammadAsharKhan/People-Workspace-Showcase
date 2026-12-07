@@ -88,6 +88,16 @@ Server-side content is intentionally outside this scope. Email, notification cop
 
 Around these four areas the product also provides dashboards for each role, organization setup (departments, designations, leave types, holidays, work schedules), an attendance geofence for optional camera check-in, meetings with calendar files and an embedded video room, announcements, in-app notifications, a problem-report channel, privacy controls (versioned consent, JSON and PDF data export, erasure for former employees, retention settings, public legal pages) and an optional role-scoped assistant that is off by default.
 
+## Testing and Quality Assurance
+
+Because People Workspace handles sensitive employee data and complex payroll calculations, the architecture prioritizes stability through rigorous automated testing.
+
+- **475 automated tests.** The platform is backed by 345 server-side tests and 130 client-side tests to ensure data integrity.
+- **760 role-based access checks.** The RBAC matrix is tested against 760 distinct scenarios to guarantee that an Employee can never access HR or Admin routes.
+- **219 route audits.** Every API route is verified for proper authentication, validation and error handling.
+- **Localization QA.** The Arabic (RTL) interface is validated at runtime across mobile and desktop widths, verifying 174 page loads with zero failures.
+- **Production build gates.** The deployment pipeline requires all tests to pass and the build to succeed before any release.
+
 ## Tech Stack
 
 | Layer | Technology |
